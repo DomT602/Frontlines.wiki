@@ -19,7 +19,7 @@ Frontlines is a mission to begin an invasion to take over a region, securing all
 
 Players: | Admins: | Developers:
 ------------------:|:------------------|:------------------
-[Sector Types]()|[Zeus]()|[SQM Editing]()
+[Sector Types](https://github.com/DomT602/Frontlines/wiki/Sector-Types)|[Zeus]()|[SQM Editing]()
 [Logistics]()
 [Civilian and Guerillas]()
 [Command]()
