@@ -21,7 +21,6 @@ Players: | Admins: | Developers:
 ------------------:|:------------------|:------------------
 [Sector Types](https://github.com/DomT602/Frontlines/wiki/Sector-Types)|[Zeus]()|[SQM Editing]()
 [Logistics]()
-[Civilian and Guerillas]()
+[Civilian and Guerillas](https://github.com/DomT602/Frontlines/wiki/Civilians-and-Guerillas)
 [Command]()
-[Secondary Missions]()
-[Side Missions]()
+[Missions](https://github.com/DomT602/Frontlines/wiki/Missions)
