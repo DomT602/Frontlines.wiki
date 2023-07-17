@@ -23,5 +23,5 @@ Players: | Admins: | Developers:
 [Sector Types](https://github.com/DomT602/Frontlines/wiki/Sector-Types)
 [Civilian and Guerillas](https://github.com/DomT602/Frontlines/wiki/Civilians-and-Guerillas)
 [Missions](https://github.com/DomT602/Frontlines/wiki/Missions)
-[Logistics]()
-[Command]()
+[Logistics](https://github.com/DomT602/Frontlines/wiki/Logistics)
+[Command](https://github.com/DomT602/Frontlines/wiki/Command)
