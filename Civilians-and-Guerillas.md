@@ -14,3 +14,9 @@ There are a number of ways you can reduce your reputation in a sector;
 - Stealing civilian vehicles
 
 ## Guerillas
+Guerilla forces are active in the region and their allegiance will depend on your reputation with the local population. 
+
+If you have a negative rating overall, guerillas may fight against you and work with Opfor.
+
+If you have a positive rating overall, a new menu is available to commanders which provides access to various Supports shown in the menu below. Each of these require a different overall reputation and have a different cooldown to be used again which is all shown within the menu.
+
