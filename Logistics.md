@@ -2,7 +2,7 @@ Logistics plays a key part in Frontlines with it allowing you to build up your F
 
 ## Build Menu
 
-At all FOBs, certain roles have access to the Build Menu which provides access to all the buildings and objects that a faction has access to. The menu has a search bar at the bottom which can help you find a specific vehicle. The summary text on the right summarises the objects resource cost, any specific vehicle information and any extra requirements (such as certain civilian reputations) that muust be met to allow you to build the item.
+At all FOBs, certain roles have access to the Build Menu which provides access to all the buildings and objects that a faction has access to. The menu has a search bar at the bottom which can help you find a specific vehicle. The summary text on the right summarises the objects resource cost, any specific vehicle information and any extra requirements (such as certain civilian reputations) that must be met to allow you to build the item.
 
 ![20230718104438_1](https://github.com/DomT602/Frontlines/assets/32492434/cac4731a-b36c-44bc-b1c1-1d45da4b1252)
 
