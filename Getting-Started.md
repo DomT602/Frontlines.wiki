@@ -8,7 +8,7 @@ The Dynamic Groups system acts as an in-game lobby to allow you to change roles 
 
 An example setup can be seen below.
 
-![20220412093508_1](https://github.com/DomT602/Frontlines/assets/32492434/445ed1b1-a8d2-4a7a-be0d-1df17242b101)
+![20230718104845_1](https://github.com/DomT602/Frontlines/assets/32492434/5bf64970-e77c-4f1f-9f73-5f8ec61ff443)
 
 ## ACE Integration
 Frontlines has been fully integrated with ACE and uses ACE Actions throughout. There are a number of options available through self interact when near the FOB which are shown below, some of these are only visible in certain roles.
