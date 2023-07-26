@@ -7,3 +7,7 @@ The gamemode is straight forward to setup a customised mission.
 5. In the 'Factions' folder, select your desired factions from each folder and paste them into the 'Config' folder of the mission
 6. Remove the suffix from the civilian, opfor and guerilla config files (e.g Config_Civilian_Altian becomes Config_Civilian)
 7. Pack the mission as a PBO and load onto the server
+
+The config folder should finish look like this:
+
+![Screenshot 2023-07-26 115009](https://github.com/DomT602/Frontlines/assets/32492434/3b473995-206b-4e4c-967f-65a7d160a6ba)
