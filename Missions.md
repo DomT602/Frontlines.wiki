@@ -11,6 +11,7 @@ Convoy Ambush | Threat level > 33% and Logistics routes in use | The enemy have 
 Counter-Attack | Threat level > 33% and more then 10% of the sectors taken | The enemy have sent an assault to regain a frontline sector. You need to head there and fend off the assault, you have 30 minutes until the enemy retake the sector.
 FOB Assault | Threat level > 80% and more then 3 players on | The enemy are sending a massive assault to attack one of your FOBs. They are throwing everything at you so expect them in 10 minutes, setup your defences and be ready!
 Repair Request | Any civilian sector with destroyed buildings | A local civilian sector has requested supplies to rebuild some of the damage that has been done to them. You have 30 minutes until the request expires.
+Destroy Opfor Convoy | Opfor control a factory | An enemy convoy has been spotted on the way to resupply a frontline sector, intercept it and take the resources for yourself whilst reducing the enemy threat level.
 
 ## Secondary Missions
 
@@ -23,7 +24,7 @@ Utilising the Intel Menu, you can start missions yourself to gain various benefi
 Mission | Default requirements | Description | Rewards | Failure
 ------------------:|:------------------|:------------------|:------------------|:------------------
 FOB Hunt | 25 Intel | We have recieved some intel that a FOB is located inside the red zone on your map. Destroying this FOB would disrupt the enemies supply lines and command and control effectiveness. You will need to locate and destroy the FOB's assets (laptops, supply trucks and containers) to complete this mission. | -40 Threat level
-Raid Enemy Depot | 15 Intel | We have recieved some intel that a supply depot has been setup behind enemy lines. This depot could provide us plenty of resources to continue our efforts while disrupting the enemy. Bring the trucks back to the FOB to secure the resources. | -5 Threat level, +400 resources per truck recovered to a FOB
+Raid Enemy Depot | 15 Intel | We have recieved some intel that a supply depot has been setup behind enemy lines. This depot could provide us plenty of resources to continue our efforts while disrupting the enemy. Bring the trucks back to the FOB to secure the resources. | -5 Threat level, +400 resources per truck recovered to a FOB, Opfor Heavy Vehicles Temporarily Disabled
 Secure Downed UAV | 10 Intel | We have recieved some intel that an enemy UAV has crashed inside the red zone on your map. Capturing this UAV would provide us with intel on the enemies movements and plans. The enemy are looking to secure it, and will be done within approximately 20 minutes, go there and secure it before they can! | +30 Intel
 Setup Listening Post | None | We are able to setup a Listening Post nearby to our frontlines to gain more intel. Setting this post up would provide us a continuous stream of intel for 30 minutes. The post can be found in the Logistics section of the Build Menu. Once active, it is likely to be attacked by the enemy, ensure it is protected. | +2 Intel per minute active | +5 Threat if destroyed
 Clear UXOs | 3 Intel | The local population has requested our help to clear an area of UXOs that were left behind. The UXOs will most likely be left near roads so keep an eye out as you travel in. Completing this task will improve our relations with the locals. | +30 Local Civilian Reputation
