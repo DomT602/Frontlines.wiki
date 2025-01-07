@@ -31,7 +31,7 @@ diag_log text "Export Finished";
 7. Add your composition to the desired array in Config_Compositions
 
 ### Special Objects
-* For Opfor AA & Artillery Sites: PortableHelipadLight_01_yellow_F is the class used to designate where vehicles are placed
+* For Opfor AA & Artillery Sites: PortableHelipadLight_01_yellow_F is the class used to designate where vehicles are placed - so any vehicle classname should be replaced with it
 * For Opfor FOBs: There are two arrays, the first array is the objects, and the second array is the objectives that need to be destroyed so make sure to split them
 * For Opfor Supply Depots: Similarily to the FOBs there is an object and objective array. The depot needs space to have a HEMTT sized truck stored - these will go into the objectives and then rename the class to one of the following depending on what type of truck you want it to be: "opforSupplyTruck", "opforFuelTruck", "opforAmmoTruck"
 * For Radio Towers: The first element of the radio tower array is the approximate distance in metres the composition takes up which is used to decide which tower to spawn. The towers should be ordered from biggest to smallest
