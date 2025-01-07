@@ -9,11 +9,11 @@ If you would like to make your own compositions (such as FOBs, supply depots, AA
 ```sqf
 private _centre = getPosATL player;
 
-diag_log "Export:";
-diag_log "{";
+diag_log text "Export:";
+diag_log text "{";
 {
 	(getPosATL _x) params ["_xPos","_yPos","_zPos"];
-	diag_log format [
+	diag_log text format [
 		"	{""%1"",{%2,%3,%4},%5},",
 		typeOf _x,
 		(_xPos - (_centre select 0)) toFixed 2,
@@ -21,10 +21,10 @@ diag_log "{";
 		_zPos toFixed 2,
 		(getDir _x) toFixed 2
 	];
-} forEach ((nearestObjects [_centre,["All"],50]) - [player]);
-diag_log "};";
+} forEach ((nearestObjects [_centre, ["All"], 50]) - [player]);
+diag_log text "};";
 
-diag_log "Export Finished";
+diag_log text "Export Finished";
 ```
 5. Enter your RPT log and find the output
 6. Take the output and remove the RPT timestamps and the final comma
